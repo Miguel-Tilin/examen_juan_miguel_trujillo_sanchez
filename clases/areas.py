@@ -10,3 +10,9 @@ def area_rectangulo(base, altura):
     altura = np.array(altura, dtype=float)
     return base * altura
 
+
+radio = float(input("Ingresa el radio del círculo: "))
+
+area = np.pi * np.power(radio, 2)
+
+print(f"El área del círculo es: {area}")
